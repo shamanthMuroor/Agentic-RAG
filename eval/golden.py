@@ -47,7 +47,7 @@ def validate(items: list):
             if not any(normalize(phrase) in t for t in texts.values()):
                 print(f"FAIL {qid}: evidence {phrase!r} not found in {list(texts)}")
                 errors += 1
-    return
+    return errors
 
 
 if __name__ == "__main__":
